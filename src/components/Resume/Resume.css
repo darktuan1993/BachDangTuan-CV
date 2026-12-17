@@ -92,12 +92,13 @@ body.dark-theme {
 
 /*========== Font size variables to scale cv ==========*/
 body.scale-cv {
-    --h1-font-size-rs: 0.938rem;
-    --h2-font-size-rs: 0.938rem;
-    --h3-font-size-rs: 0.875rem;
-    --normal-font-size-rs: 0.813rem;
-    --small-font-size-rs: 0.75rem;
-    --smaller-font-size-rs: 0.688rem;
+    --h1-font-size-rs: 1.08rem;
+    --h2-font-size-rs: 0.88rem;
+    --h3-font-size-rs: 0.82rem;
+    --normal-font-size-rs: 0.76rem;
+    --small-font-size-rs: 0.72rem;
+    --smaller-font-size-rs: 0.68rem;
+    line-height: 1.48;
 }
 
 /*========== Generate PDF button ==========*/
@@ -117,83 +118,166 @@ body.scale-cv {
 
 /*========== Classes modified to reduce size and print on A4 sheet ==========*/
 .scale-cv .change-theme,
+.scale-cv .change-language,
+.scale-cv .button-download,
 .scale-cv .generate-pdf {
     display: none;
 }
 
 .scale-cv .bd-containerRS {
-    max-width: 595px;
+    max-width: 794px;
+}
+
+.scale-cv .resume {
+    display: grid;
+    grid-template-columns: 32% 68%;
+    box-shadow: none;
+    background-color: var(--container-color-rs);
+    border: 1px solid rgba(112, 112, 112, 0.14);
+}
+
+.scale-cv .resume__left {
+    background-color: var(--container-color-rs-alt);
+    padding: 0.75rem 1rem;
+}
+
+.scale-cv .resume__right {
+    background-color: var(--container-color-rs);
+    padding: 0.75rem 1.25rem;
 }
 
 .scale-cv .sectionRS {
-    padding: 1.5rem 0 0.8rem;
+    padding: 0.75rem 0 0.45rem;
 }
 
 .scale-cv .sectionRS-title {
-    margin-bottom: 0.75rem;
-}
-
-.scale-cv .resume__left,
-.scale-cv .resume__right {
-    padding: 0 1rem;
+    margin-bottom: 0.55rem;
+    padding-bottom: 0.28rem;
+    border-bottom: 1.5px solid rgba(112, 112, 112, 0.26);
+    text-align: left;
+    letter-spacing: 0.08rem;
+    break-after: avoid;
+    page-break-after: avoid;
 }
 
 .scale-cv .homeRS__img {
-    width: 90px;
-    height: 90px;
+    width: 84px;
+    height: 84px;
+    margin-bottom: 0.35rem;
 }
 
 .scale-cv .homeRS__container {
-    gap: 1.5rem;
+    gap: 0.9rem;
+    padding-top: 0.25rem;
 }
 
 .scale-cv .homeRS__data {
-    gap: 0.25rem;
+    gap: 0.2rem;
+}
+
+.scale-cv .homeRS__title {
+    font-weight: var(--font-semi-bold-rs);
+}
+
+.scale-cv .homeRS__profession {
+    font-size: var(--small-font-size-rs);
+    margin-bottom: 0.2rem;
 }
 
 .scale-cv .homeRS__address,
 .scale-cv .socialRS__container {
-    gap: 0.75rem;
+    gap: 0.45rem;
+}
+
+.scale-cv .homeRS__information,
+.scale-cv .socialRS__link {
+    font-size: var(--small-font-size-rs);
+    word-break: break-word;
 }
 
 .scale-cv .homeRS__icon,
 .scale-cv .socialRS__icon,
 .scale-cv .interestsRS__icon {
-    font-size: 1rem;
+    font-size: 0.95rem;
+    margin-right: 0.35rem;
+    flex-shrink: 0;
+}
+
+.scale-cv .profileRS__description,
+.scale-cv .experienceRS__description {
+    text-align: justify;
+    line-height: 1.48;
 }
 
 .scale-cv .educationRS__container,
-.scale-cv .experienceRS__container,
+.scale-cv .experienceRS__container {
+    gap: 0.8rem;
+}
+
 .scale-cv .certificateRS__container {
-    gap: 1rem;
+    gap: 0.5rem;
+    padding-bottom: 0.45rem;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.scale-cv .certificateRS__container img {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+}
+
+.scale-cv .certificateRS__title {
+    font-size: 0.74rem;
+    line-height: 1.32;
+}
+
+.scale-cv .educationRS__content,
+.scale-cv .skillsRS__name,
+.scale-cv .experienceRS__title,
+.scale-cv .experienceRS__description {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.scale-cv .experienceRS__title {
+    font-weight: var(--font-semi-bold-rs);
+    break-after: avoid;
+    page-break-after: avoid;
 }
 
 .scale-cv .educationRS__time,
 .scale-cv .experienceRS__time {
-    padding-right: 0.5rem;
+    padding-right: 0.55rem;
 }
 
 .scale-cv .educationRS__rounder,
 .scale-cv .experienceRS__rounder {
-    width: 11px;
-    height: 11px;
-    margin-top: 0.22rem;
+    width: 10px;
+    height: 10px;
+    margin-top: 0.25rem;
 }
 
 .scale-cv .educationRS__line,
 .scale-cv .experienceRS__line {
-    width: 1px;
-    height: 110%;
-    transform: translate(5px, 0);
+    width: 1.5px;
+    height: 108%;
+    transform: translate(4.25px, 0);
 }
 
 .scale-cv .educationRS__data,
 .scale-cv .experienceRS__data {
-    gap: 0.25rem;
+    gap: 0.28rem;
 }
 
 .scale-cv .skillsRS__name {
-    margin-bottom: var(--mb-1-rs);
+    margin-bottom: 0.45rem;
+    font-size: var(--small-font-size-rs);
+}
+
+.scale-cv .skillsRS__name img {
+    width: 26px;
+    height: 26px;
 }
 
 .scale-cv .interestsRS__container {
@@ -675,6 +759,10 @@ img {
 
     .resume__left {
         background-color: var(--container-color-rs-alt);
+    }
+
+    .resume__right {
+        background-color: var(--container-color-rs);
     }
 
     .resume__left,

@@ -25,6 +25,11 @@ const dataNavbar = [
         navIcon: "bx bx-briefcase-alt navRS__icon"
     },
     {
+        navTitle: "Projects",
+        navHref: "#projects",
+        navIcon: "bx bx-code-alt navRS__icon"
+    },
+    {
         navTitle: "Certificates",
         navHref: "#certificates",
         navIcon: "bx bx-award navRS__icon"

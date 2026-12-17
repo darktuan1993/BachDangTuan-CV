@@ -1,0 +1,338 @@
+/*========== FLOATING EDITOR TOOLBAR ==========*/
+.cv-editor-toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #e5e7eb;
+    padding: 0.6rem 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+body.dark-theme .cv-editor-toolbar {
+    background: rgba(33, 33, 33, 0.94);
+    border-bottom-color: #3a3a3a;
+}
+
+.cv-editor-toolbar__inner {
+    max-width: 1428px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.cv-editor-toolbar__left,
+.cv-editor-toolbar__right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.cv-toolbar-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.4rem 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    color: #1f2937;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-family: inherit;
+}
+
+body.dark-theme .cv-toolbar-btn {
+    background: #2c2c2c;
+    border-color: #444;
+    color: #f3f4f6;
+}
+
+.cv-toolbar-btn:hover:not(:disabled) {
+    background: #f3f4f6;
+    border-color: #9ca3af;
+}
+
+.cv-toolbar-btn:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+body.dark-theme .cv-toolbar-btn:hover {
+    background: #3a3a3a;
+}
+
+.cv-toolbar-btn--primary {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+.cv-toolbar-btn--primary:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    color: #ffffff;
+}
+
+.cv-toolbar-btn--active {
+    background: #059669;
+    border-color: #059669;
+    color: #ffffff;
+}
+
+.cv-toolbar-btn--active:hover {
+    background: #047857;
+    border-color: #047857;
+    color: #ffffff;
+}
+
+.cv-toolbar-btn--danger {
+    color: #dc2626;
+    border-color: #fca5a5;
+}
+
+.cv-toolbar-btn--danger:hover {
+    background: #fef2f2;
+    border-color: #dc2626;
+}
+
+.cv-toolbar-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.8rem;
+    color: #059669;
+    font-weight: 500;
+}
+
+.cv-toolbar-notice {
+    font-size: 0.8rem;
+    color: #2563eb;
+    font-weight: 500;
+    padding: 0.2rem 0.5rem;
+    background: #eff6ff;
+    border-radius: 4px;
+}
+
+/*========== INLINE EDITABLE INPUTS ==========*/
+.cv-editable-input {
+    width: 100%;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    color: inherit;
+    background: rgba(37, 99, 235, 0.04);
+    border: 1px dashed rgba(37, 99, 235, 0.45);
+    border-radius: 4px;
+    padding: 2px 6px;
+    outline: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+    line-height: 1.45;
+}
+
+.cv-editable-input:hover {
+    border-color: rgba(37, 99, 235, 0.8);
+    background: rgba(37, 99, 235, 0.08);
+}
+
+.cv-editable-input:focus {
+    border-style: solid;
+    border-color: #2563eb;
+    background: rgba(255, 255, 255, 0.9);
+    color: #111827;
+}
+
+body.dark-theme .cv-editable-input:focus {
+    background: #1f1f1f;
+    color: #f9fafb;
+}
+
+.cv-editable-textarea {
+    resize: none;
+    overflow: hidden;
+    display: block;
+}
+
+.cv-editable-inline {
+    display: inline-block;
+    width: auto;
+    min-width: 110px;
+}
+
+.cv-editable-url {
+    font-size: 0.78rem !important;
+    color: #2563eb !important;
+    margin-top: 2px;
+}
+
+.cv-editable-select {
+    font-size: 0.78rem;
+    padding: 2px 4px;
+    border-radius: 4px;
+    border: 1px dashed rgba(37, 99, 235, 0.45);
+    background: rgba(37, 99, 235, 0.04);
+    color: inherit;
+    cursor: pointer;
+}
+
+/*========== EDITABLE IMAGE ==========*/
+.cv-editable-image-wrapper {
+    position: relative;
+    display: inline-flex;
+    justify-self: center;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.cv-editable-image-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+    border-radius: inherit;
+}
+
+.cv-editable-image-wrapper:hover .cv-editable-image-overlay {
+    opacity: 1;
+}
+
+.cv-editable-image-wrapper .homeRS__img + .cv-editable-image-overlay {
+    border-radius: 50%;
+    margin-bottom: var(--mb-1-rs);
+}
+
+/*========== SECTION / ITEM CONTROLS ==========*/
+.cv-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: var(--mb-3-rs);
+}
+
+.cv-section-header .sectionRS-title {
+    margin-bottom: 0;
+}
+
+.cv-edit-card {
+    position: relative;
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: 1px dashed rgba(107, 114, 128, 0.35);
+    background: rgba(37, 99, 235, 0.02);
+    margin-bottom: 0.5rem;
+}
+
+.cv-item-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    flex-shrink: 0;
+}
+
+.cv-mini-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    padding: 0.2rem 0.45rem;
+    font-size: 0.75rem;
+    border-radius: 4px;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    color: #374151;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-family: inherit;
+}
+
+body.dark-theme .cv-mini-btn {
+    background: #2c2c2c;
+    border-color: #4b5563;
+    color: #e5e7eb;
+}
+
+.cv-mini-btn:hover:not(:disabled) {
+    background: #eff6ff;
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.cv-mini-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.cv-mini-btn--add {
+    background: #eff6ff;
+    border-color: #93c5fd;
+    color: #1d4ed8;
+    font-weight: 500;
+}
+
+.cv-mini-btn--add:hover {
+    background: #dbeafe;
+    border-color: #2563eb;
+}
+
+.cv-mini-btn--delete {
+    color: #dc2626;
+    border-color: #fca5a5;
+}
+
+.cv-mini-btn--delete:hover {
+    background: #fef2f2;
+    border-color: #dc2626;
+    color: #b91c1c;
+}
+
+.cv-bullet-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.35rem;
+}
+
+.cv-bullet-row .cv-editable-input {
+    flex: 1;
+}
+
+/*========== HIDE EDITOR CHROME IN PDF / PRINT ==========*/
+.scale-cv .no-print,
+.scale-cv .cv-editor-toolbar,
+.scale-cv .cv-item-actions,
+.scale-cv .cv-mini-btn {
+    display: none !important;
+}
+
+@page {
+    size: A4 portrait;
+    margin: 8mm;
+}
+
+@media print {
+    .no-print,
+    .cv-editor-toolbar,
+    .cv-item-actions,
+    .cv-mini-btn,
+    .change-theme,
+    .change-language,
+    .button-download {
+        display: none !important;
+    }
+}

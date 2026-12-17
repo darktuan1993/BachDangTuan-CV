@@ -4,6 +4,7 @@
   "Education": "Đào Tạo",
   "Interests": "Sở Thích",
   "EXPERIENCE": "Kinh Nghiệm làm việc",
+  "PROJECTS": "Dự Án Tiêu Biểu",
   "DEVELOPING APPLICATION FOR WORK": "Phát triển ứng dụng cho công việc",
 
   "- My name is Bach Dang Tuan, I am an IT engineer with many years of experience.": "- Tôi tên là Bạch Đăng Tuấn, một kĩ sư IT với nhiều năm kinh nghiệm nghề.",
@@ -15,10 +16,11 @@
   "download cv": "Tải CV",
   "bachdangtuan.dev@gmail.com": "bachdangtuan.dev@gmail.com",
   "Skill programmer": "Kĩ năng khác",
-  "Certificates & Verify": "Chứng chỉ",
+  "Certificates & Verify": "Chứng nhận năng lực",
   "more": "xem thêm",
 
   "Position: ": "Vị trí: ",
+  "Role: ": "Vai trò: ",
   "- Plan new architecture (draw flow activity diagram, architectural connection model of High Availability application)": "- Lên kế mô hình hoạt động đảm bảo tính sẵn sàng của hệ thống khi triển khai dự án mới, số lượng server cần thiết và môi trường triển khai ứng dụng",
   "- Management of HIS/EMR application for 25 company projects for hospitals on On-premise platform, Cloud Computing": "- Quản trị app HIS/EMR 25 dự án của cty cho các bệnh viện  trên nền tảng On-premise, điện toán đám mây.(4 dự án trên AWS, 2 dự án chạy cloud Sunteco và Viettel Cloud)",
   "- Build centralized monitoring alert system Prometheus for ~400 VMs": "- Xây dựng hệ thống cảnh báo giám sát tập trung với Prometheus cho ~400 VM, 3500 service container, giám sát log Loki, show querry chậm với databases PostgresSQL",
@@ -34,6 +36,5 @@
   "- Deploy, Setup Gitlab CI/CD Ansible solution for nginx plus config": "- Triển khai cài đặt giải pháp Gitlab CI/CD - Ansible automation cho việc tự động triển khai cấu hình nginx ",
   "- Write a tool to automatically install agent software (nagios, wazuh,...) to serve the installation of 500-1000 servers": "- Viết các loại tool cài đặt tự động phần mềm giám sát (nagios agent, wazuh cho khoảng 500-1000 máy chủ",
   "- Deploy gitlab CI / Ansible for DNS server": "- Triển khai giải pháp Gitlab CI/ Ansible quản trị cho máy chủ DNS Server "
-
-
+  
 }
